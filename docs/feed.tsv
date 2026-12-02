@@ -1368,15 +1368,15 @@ S84765472	35		30
 548082/BIL	20		35
 548082/CER	20		35
 0267001	50	knipidee	30
-0267020	45	knipidee	35
+0267020	45	knipidee	25
 0267091	45	knipidee	15
 0267092	45	knipidee	35
 0267110	45	knipidee	20
 0267179	45	knipidee	25
 0267215	50	knipidee	30
-0267320	45	knipidee	15
+0267320	45	knipidee	25
 0267321	45	knipidee	35
-0267322	50	knipidee	25
+0267322	50	knipidee	30
 0267454	45	knipidee	20
 0267456	45	knipidee	35
 0267536	45	knipidee	35
@@ -1384,8 +1384,8 @@ S84765472	35		30
 0267600	45	knipidee	35
 0267670	45	knipidee	35
 0267690	45	knipidee	20
-0267695	45	knipidee	20
-0267820	45	knipidee	20
+0267695	45	knipidee	25
+0267820	45	knipidee	25
 0267825	45	knipidee	35
 0267880	45	knipidee	35
 0267985	45	knipidee	20
@@ -1395,7 +1395,7 @@ S84765472	35		30
 267584	40	knipidee	30
 267630	45	knipidee	35
 267950	45	knipidee	35
-267960	45	knipidee	35
+267960	45	knipidee	25
 6490880	55		45
 JPL1	40	Aml dzianiny	15
 LAMBADA303	30		20
@@ -9180,9 +9180,9 @@ KP444	20	Květa	20
 80424/192545	15	Stoklasa.cz	
 80424/192548	10	Stoklasa.cz	0
 88612/192545	10	Stoklasa.cz	
-80597/192638	55	Stoklasa.cz	
-80597/192640	55	Stoklasa.cz	
-80680/192638	35	Stoklasa.cz	
+80597/192638	50	Stoklasa.cz	
+80597/192640	50	Stoklasa.cz	
+80680/192638	25	Stoklasa.cz	
 80680/192640	35	Stoklasa.cz	
 94697/192638	10	Stoklasa.cz	
 94697/192640	10	Stoklasa.cz	
@@ -9307,7 +9307,7 @@ KP444	20	Květa	20
 101247/257446	10	Stoklasa.cz	
 105275/212610	35	Stoklasa.cz	
 105275/257446	35	Stoklasa.cz	
-102360/213185	30	Stoklasa.cz	20
+102360/213185	40	Stoklasa.cz	
 102360/216662	50	Stoklasa.cz	
 102361/216662	25	Stoklasa.cz	
 102503/213239	40	Stoklasa.cz	
@@ -11259,7 +11259,7 @@ AUTOLATKABB1978L	40	Tenatex	40
 117234/257392	10	Stoklasa.cz	
 90980/205925	55	Stoklasa.cz	
 90980/205926	5	Stoklasa.cz	
-90980/244142	15	Stoklasa.cz	
+90980/244142	5	Stoklasa.cz	
 90980/257392	55	Stoklasa.cz	
 105549/206808	35	Stoklasa.cz	
 92226/206808	55	Stoklasa.cz	
@@ -13392,12 +13392,12 @@ SDL388	45	Edentex	15
 97772/209209	25	Stoklasa.cz	
 97772/232453	30	Stoklasa.cz	
 79508/191495	25	Stoklasa.cz	
-79508/191496	20	Stoklasa.cz	
-79508/191497	20	Stoklasa.cz	
+79508/191496	10	Stoklasa.cz	
+79508/191497	10	Stoklasa.cz	
 79508/202290	25	Stoklasa.cz	
 79508/212272	35	Stoklasa.cz	
 79508/212273	20	Stoklasa.cz	15
-79508/215532	20	Stoklasa.cz	
+79508/215532	10	Stoklasa.cz	
 79508/232697	20	Stoklasa.cz	
 79508/232698	20	Stoklasa.cz	
 79508/260126	50	Stoklasa.cz	
@@ -14334,18 +14334,18 @@ MR1030058	70	Quality Textiles	65
 121106/230829	10	Stoklasa.cz	
 121106/230830	10	Stoklasa.cz	
 121106/230831	10	Stoklasa.cz	
-136597/251598	50	Stoklasa.cz	
-136597/251599	50	Stoklasa.cz	
-136597/251600	50	Stoklasa.cz	
-136597/253745	50	Stoklasa.cz	
+136597/251598	60	Stoklasa.cz	
+136597/251599	60	Stoklasa.cz	
+136597/251600	60	Stoklasa.cz	
+136597/253745	60	Stoklasa.cz	
 136597/253746	55	Stoklasa.cz	
-136597/253747	50	Stoklasa.cz	
-136598/251598	25	Stoklasa.cz	
-136598/251599	25	Stoklasa.cz	
-136598/251600	25	Stoklasa.cz	
+136597/253747	60	Stoklasa.cz	
+136598/251598	35	Stoklasa.cz	
+136598/251599	35	Stoklasa.cz	
+136598/251600	35	Stoklasa.cz	
 136598/253745	10	Stoklasa.cz	
 136598/253746	35	Stoklasa.cz	
-136598/253747	25	Stoklasa.cz	
+136598/253747	35	Stoklasa.cz	
 136599/251598	10	Stoklasa.cz	
 136599/251599	10	Stoklasa.cz	
 136599/251600	10	Stoklasa.cz	
@@ -14900,6 +14900,7 @@ Q11086103	50		50
 106297/197547	15	Stoklasa.cz	
 106297/197548	15	Stoklasa.cz	
 106297/197549	15	Stoklasa.cz	
+106297/197550	15	Stoklasa.cz	
 106297/197551	15	Stoklasa.cz	
 106297/197552	15	Stoklasa.cz	
 106297/197553	15	Stoklasa.cz	
@@ -14911,9 +14912,12 @@ Q11086103	50		50
 106297/206850	15	Stoklasa.cz	
 106297/270080	20	Stoklasa.cz	
 106297/279955	20	Stoklasa.cz	
+106297/297134	15	Stoklasa.cz	
+106297/297136	15	Stoklasa.cz	
 84197/197547	25	Stoklasa.cz	
 84197/197548	25	Stoklasa.cz	
 84197/197549	25	Stoklasa.cz	
+84197/197550	25	Stoklasa.cz	
 84197/197551	25	Stoklasa.cz	
 84197/197552	25	Stoklasa.cz	
 84197/197553	25	Stoklasa.cz	
@@ -14925,6 +14929,8 @@ Q11086103	50		50
 84197/206850	25	Stoklasa.cz	
 84197/270080	15	Stoklasa.cz	
 84197/279955	20	Stoklasa.cz	
+84197/297134	25	Stoklasa.cz	
+84197/297136	25	Stoklasa.cz	
 106321/201502	15	Stoklasa.cz	
 106321/201503	15	Stoklasa.cz	
 106321/201504	15	Stoklasa.cz	
@@ -15726,8 +15732,8 @@ Q11086103	50		50
 112146/183904	10	Stoklasa.cz	-5
 112146/246807	55	Stoklasa.cz	
 112146/254020	40	Stoklasa.cz	
-138532/168168	5	Stoklasa.cz	
-138532/246807	5	Stoklasa.cz	
+138532/168168	10	Stoklasa.cz	
+138532/246807	10	Stoklasa.cz	
 65448/168168	35	Stoklasa.cz	
 65448/246807	35	Stoklasa.cz	
 151778/169763	10	Stoklasa.cz	
@@ -19290,8 +19296,8 @@ NF005	55	Brother
 106353/200701	10	Stoklasa.cz	
 100685/212422	50	Stoklasa.cz	
 100702/212422	25	Stoklasa.cz	
-100687/212423	15	Stoklasa.cz	
-100688/212423	-20	Stoklasa.cz	
+100687/212423	25	Stoklasa.cz	
+100688/212423	10	Stoklasa.cz	
 102414/213213	15	Stoklasa.cz	
 102415/213213	10	Stoklasa.cz	
 152234/213213	10	Stoklasa.cz	
@@ -21963,7 +21969,7 @@ DSD024	35	DS Digi Agentura	25
 102679/274347	10	Stoklasa.cz	
 62165/163851	50	Stoklasa.cz	
 62165/173721	50	Stoklasa.cz	
-62165/234362	60	Stoklasa.cz	
+62165/234362	55	Stoklasa.cz	
 62165/274347	55	Stoklasa.cz	
 62430/163851	35	Stoklasa.cz	
 62430/173721	10	Stoklasa.cz	
@@ -23339,8 +23345,8 @@ S5187	30	Signo	20
 107948/216148	10	Stoklasa.cz	
 107948/216151	10	Stoklasa.cz	
 107948/232430	10	Stoklasa.cz	
-107956/216141	25	Stoklasa.cz	
-107956/216142	25	Stoklasa.cz	
+107956/216141	15	Stoklasa.cz	
+107956/216142	15	Stoklasa.cz	
 107956/232437	40	Stoklasa.cz	35
 107957/216141	15	Stoklasa.cz	
 107957/216142	15	Stoklasa.cz	
@@ -30960,7 +30966,7 @@ SP826	35	Signo	20
 11876/150317	45	Stoklasa.cz	
 11876/238826	55	Stoklasa.cz	
 11876/238827	55	Stoklasa.cz	
-11876/238828	60	Stoklasa.cz	
+11876/238828	55	Stoklasa.cz	
 11876/238829	55	Stoklasa.cz	
 11876/250715	55	Stoklasa.cz	
 11878/134591	10	Stoklasa.cz	
@@ -31448,7 +31454,7 @@ SP826	35	Signo	20
 127414/174864	10	Stoklasa.cz	
 69640/174864	35	Stoklasa.cz	
 93284/174864	55	Stoklasa.cz	
-166121/174854	10	Stoklasa.cz	
+166121/174854	5	Stoklasa.cz	
 69651/174854	55	Stoklasa.cz	
 69799/174854	10	Stoklasa.cz	
 96834/174854	35	Stoklasa.cz	
@@ -33359,6 +33365,7 @@ SP826	35	Signo	20
 148007/288141	35	Stoklasa.cz	
 148007/288142	35	Stoklasa.cz	
 148007/289605	35	Stoklasa.cz	
+148007/297130	35	Stoklasa.cz	
 148008/266616	15	Stoklasa.cz	
 148008/266618	10	Stoklasa.cz	
 148008/266619	15	Stoklasa.cz	
@@ -33376,6 +33383,7 @@ SP826	35	Signo	20
 148008/288115	10	Stoklasa.cz	
 148008/288141	10	Stoklasa.cz	
 148008/289605	10	Stoklasa.cz	
+148008/297130	10	Stoklasa.cz	
 148019/267158	45	Stoklasa.cz	
 148019/267159	45	Stoklasa.cz	
 148020/267158	15	Stoklasa.cz	
@@ -34632,7 +34640,7 @@ S20903681	50	Textil Centre	45
 97198/241419	10	Stoklasa.cz	
 97199/164903	15	Stoklasa.cz	
 92161/207577	50	Stoklasa.cz	
-92161/207578	45	Stoklasa.cz	
+92161/207578	40	Stoklasa.cz	
 92161/207579	50	Stoklasa.cz	
 92161/210803	20	Stoklasa.cz	10
 95447/207577	35	Stoklasa.cz	
@@ -36727,8 +36735,8 @@ KNH465	40	Květa	30
 141068/257447	50	Stoklasa.cz	
 141069/257447	25	Stoklasa.cz	
 141070/257447	10	Stoklasa.cz	
-141751/258300	50	Stoklasa.cz	
-141753/258300	25	Stoklasa.cz	
+141751/258300	60	Stoklasa.cz	
+141753/258300	35	Stoklasa.cz	
 154149/258300	10	Stoklasa.cz	
 142120/258826	55	Stoklasa.cz	
 142121/258826	35	Stoklasa.cz	
@@ -37106,13 +37114,13 @@ KNH465	40	Květa	30
 151662/272990	55	Stoklasa.cz	
 151662/272991	45	Stoklasa.cz	
 151662/272992	35	Stoklasa.cz	
-151662/272993	45	Stoklasa.cz	
-151662/272994	45	Stoklasa.cz	
+151662/272993	50	Stoklasa.cz	
+151662/272994	50	Stoklasa.cz	
 151663/272990	35	Stoklasa.cz	
 151663/272991	15	Stoklasa.cz	
 151663/272992	10	Stoklasa.cz	
 151663/272993	15	Stoklasa.cz	
-151663/272994	15	Stoklasa.cz	
+151663/272994	25	Stoklasa.cz	
 151664/272990	10	Stoklasa.cz	
 151664/272991	10	Stoklasa.cz	
 151664/272992	10	Stoklasa.cz	
@@ -37233,27 +37241,27 @@ KNH465	40	Květa	30
 123679/234735	55	Stoklasa.cz	
 124403/234735	10	Stoklasa.cz	
 124404/234735	35	Stoklasa.cz	
-129618/244494	50	Stoklasa.cz	
-129618/244495	50	Stoklasa.cz	
-129618/244496	50	Stoklasa.cz	
-129618/244497	50	Stoklasa.cz	
-129618/244498	50	Stoklasa.cz	
-129618/244499	50	Stoklasa.cz	
+129618/244494	45	Stoklasa.cz	
+129618/244495	45	Stoklasa.cz	
+129618/244496	45	Stoklasa.cz	
+129618/244497	45	Stoklasa.cz	
+129618/244498	45	Stoklasa.cz	
+129618/244499	45	Stoklasa.cz	
 129618/244500	50	Stoklasa.cz	
-129618/244501	50	Stoklasa.cz	
-129618/244502	50	Stoklasa.cz	
+129618/244501	45	Stoklasa.cz	
+129618/244502	45	Stoklasa.cz	
 129618/244503	50	Stoklasa.cz	
 129618/244504	60	Stoklasa.cz	
 129618/244505	55	Stoklasa.cz	
-129619/244494	25	Stoklasa.cz	
-129619/244495	25	Stoklasa.cz	
-129619/244496	25	Stoklasa.cz	
-129619/244497	25	Stoklasa.cz	
-129619/244498	25	Stoklasa.cz	
-129619/244499	25	Stoklasa.cz	
+129619/244494	15	Stoklasa.cz	
+129619/244495	15	Stoklasa.cz	
+129619/244496	15	Stoklasa.cz	
+129619/244497	15	Stoklasa.cz	
+129619/244498	15	Stoklasa.cz	
+129619/244499	15	Stoklasa.cz	
 129619/244500	25	Stoklasa.cz	
-129619/244501	25	Stoklasa.cz	
-129619/244502	25	Stoklasa.cz	
+129619/244501	15	Stoklasa.cz	
+129619/244502	15	Stoklasa.cz	
 129619/244503	25	Stoklasa.cz	
 129619/244504	35	Stoklasa.cz	
 129619/244505	35	Stoklasa.cz	
@@ -37433,8 +37441,8 @@ KNH465	40	Květa	30
 152702/274840	10	Stoklasa.cz	
 152702/274841	10	Stoklasa.cz	
 152702/274842	10	Stoklasa.cz	
-44/109486	25	Stoklasa.cz	
-95623/109486	15	Stoklasa.cz	
+44/109486	40	Stoklasa.cz	
+95623/109486	20	Stoklasa.cz	
 112025/132948	15	Stoklasa.cz	
 112025/182270	15	Stoklasa.cz	
 112025/182271	15	Stoklasa.cz	
@@ -39670,7 +39678,7 @@ KNH465	40	Květa	30
 56049/154063	25	Stoklasa.cz	
 56049/173524	25	Stoklasa.cz	
 56049/233172	25	Stoklasa.cz	
-56049/233173	25	Stoklasa.cz	
+56049/233173	15	Stoklasa.cz	
 56050/154346	15	Stoklasa.cz	
 95677/154346	10	Stoklasa.cz	
 56121/154384	15	Stoklasa.cz	
@@ -46783,8 +46791,8 @@ KNH465	40	Květa	30
 152389/274455	40	Stoklasa.cz	
 152389/274456	20	Stoklasa.cz	
 152389/274457	20	Stoklasa.cz	
-152390/274444	15	Stoklasa.cz	
-152390/285096	15	Stoklasa.cz	
+152390/274444	25	Stoklasa.cz	
+152390/285096	25	Stoklasa.cz	
 152391/274444	10	Stoklasa.cz	
 152391/285096	10	Stoklasa.cz	
 151908/273445	15	Stoklasa.cz	
@@ -47568,9 +47576,9 @@ KNH465	40	Květa	30
 153817/276222	35	Stoklasa.cz	
 153817/276223	35	Stoklasa.cz	
 153817/276225	35	Stoklasa.cz	
-153818/276222	10	Stoklasa.cz	
-153818/276223	10	Stoklasa.cz	
-153818/276225	10	Stoklasa.cz	
+153818/276222	5	Stoklasa.cz	
+153818/276223	5	Stoklasa.cz	
+153818/276225	5	Stoklasa.cz	
 153810/276214	40	Stoklasa.cz	
 153810/276215	40	Stoklasa.cz	
 153810/276216	40	Stoklasa.cz	
@@ -48070,8 +48078,8 @@ KNH465	40	Květa	30
 77498/230601	10	Stoklasa.cz	
 77498/235118	10	Stoklasa.cz	
 115144/187766	10	Stoklasa.cz	
-76875/187766	50	Stoklasa.cz	
-77609/187766	25	Stoklasa.cz	
+76875/187766	45	Stoklasa.cz	
+77609/187766	15	Stoklasa.cz	
 138161/187728	25	Stoklasa.cz	
 138161/187729	25	Stoklasa.cz	
 138161/207265	10	Stoklasa.cz	
@@ -48766,12 +48774,12 @@ KNH465	40	Květa	30
 145214/263208	10	Stoklasa.cz	
 145214/263209	10	Stoklasa.cz	
 145214/263210	10	Stoklasa.cz	
-153184/275496	20	Stoklasa.cz	
-153184/275497	20	Stoklasa.cz	
-153184/275498	20	Stoklasa.cz	
-153185/275496	10	Stoklasa.cz	
-153185/275497	10	Stoklasa.cz	
-153185/275498	10	Stoklasa.cz	
+153184/275496	15	Stoklasa.cz	
+153184/275497	15	Stoklasa.cz	
+153184/275498	15	Stoklasa.cz	
+153185/275496	5	Stoklasa.cz	
+153185/275497	5	Stoklasa.cz	
+153185/275498	5	Stoklasa.cz	
 154113/276418	40	Stoklasa.cz	
 154114/276418	20	Stoklasa.cz	
 154110/276429	30	Stoklasa.cz	
@@ -54513,10 +54521,10 @@ KNH465	40	Květa	30
 123214/248455	10	Stoklasa.cz	
 123214/257642	10	Stoklasa.cz	
 123214/295653	10	Stoklasa.cz	
-11312/70106	40	Stoklasa.cz	
-11312/70133	40	Stoklasa.cz	
-97596/70106	15	Stoklasa.cz	
-97596/70133	15	Stoklasa.cz	
+11312/70106	15	Stoklasa.cz	
+11312/70133	15	Stoklasa.cz	
+97596/70106	10	Stoklasa.cz	
+97596/70133	10	Stoklasa.cz	
 110684/121243	30	Stoklasa.cz	
 11316/121243	50	Stoklasa.cz	
 36934/144963	40	Stoklasa.cz	
@@ -54831,10 +54839,10 @@ KNH465	40	Květa	30
 144124/261515	20	Stoklasa.cz	
 144125/261514	20	Stoklasa.cz	
 144125/261515	40	Stoklasa.cz	
-144118/261560	15	Stoklasa.cz	
-144118/261561	15	Stoklasa.cz	
-144118/261562	15	Stoklasa.cz	
-144118/268042	15	Stoklasa.cz	
+144118/261560	35	Stoklasa.cz	
+144118/261561	35	Stoklasa.cz	
+144118/261562	35	Stoklasa.cz	
+144118/268042	35	Stoklasa.cz	
 144119/261560	10	Stoklasa.cz	
 144119/261561	10	Stoklasa.cz	
 144119/261562	10	Stoklasa.cz	
@@ -56216,9 +56224,9 @@ KNH465	40	Květa	30
 152671/285957	15	Stoklasa.cz	
 152671/285958	15	Stoklasa.cz	
 152671/285959	15	Stoklasa.cz	
-154063/276414	25	Stoklasa.cz	
+154063/276414	15	Stoklasa.cz	
 154063/276415	25	Stoklasa.cz	
-154063/276416	25	Stoklasa.cz	
+154063/276416	15	Stoklasa.cz	
 154063/276417	40	Stoklasa.cz	
 154064/276414	10	Stoklasa.cz	
 154064/276415	20	Stoklasa.cz	
@@ -57419,13 +57427,13 @@ KNH465	40	Květa	30
 90420/247861	35	Stoklasa.cz	
 90420/258456	35	Stoklasa.cz	
 90420/266681	35	Stoklasa.cz	
-98752/204210	10	Stoklasa.cz	
-98752/247857	10	Stoklasa.cz	
-98752/247859	10	Stoklasa.cz	
-98752/247860	10	Stoklasa.cz	
-98752/247861	10	Stoklasa.cz	
-98752/258456	10	Stoklasa.cz	
-98752/266681	10	Stoklasa.cz	
+98752/204210	5	Stoklasa.cz	
+98752/247857	5	Stoklasa.cz	
+98752/247859	5	Stoklasa.cz	
+98752/247860	5	Stoklasa.cz	
+98752/247861	5	Stoklasa.cz	
+98752/258456	5	Stoklasa.cz	
+98752/266681	5	Stoklasa.cz	
 90422/204084	55	Stoklasa.cz	
 90423/204084	35	Stoklasa.cz	
 99134/204084	10	Stoklasa.cz	
@@ -57714,20 +57722,20 @@ KNH465	40	Květa	30
 106707/215566	55	Stoklasa.cz	
 106708/215566	35	Stoklasa.cz	
 106709/215566	10	Stoklasa.cz	
-107095/215757	25	Stoklasa.cz	
-107095/215758	25	Stoklasa.cz	
+107095/215757	40	Stoklasa.cz	
+107095/215758	40	Stoklasa.cz	
 107095/267111	40	Stoklasa.cz	
-107095/267112	25	Stoklasa.cz	
+107095/267112	40	Stoklasa.cz	
 107095/267113	55	Stoklasa.cz	
-107095/267114	25	Stoklasa.cz	
+107095/267114	40	Stoklasa.cz	
 107095/267115	40	Stoklasa.cz	
 107095/267116	55	Stoklasa.cz	
-107096/215757	15	Stoklasa.cz	
-107096/215758	15	Stoklasa.cz	
+107096/215757	20	Stoklasa.cz	
+107096/215758	20	Stoklasa.cz	
 107096/267111	40	Stoklasa.cz	
-107096/267112	15	Stoklasa.cz	
+107096/267112	20	Stoklasa.cz	
 107096/267113	35	Stoklasa.cz	
-107096/267114	15	Stoklasa.cz	
+107096/267114	20	Stoklasa.cz	
 107096/267116	35	Stoklasa.cz	
 108977/217181	25	Stoklasa.cz	
 108977/217182	25	Stoklasa.cz	
@@ -57873,8 +57881,8 @@ KNH465	40	Květa	30
 112630/220890	10	Stoklasa.cz	
 112631/220893	40	Stoklasa.cz	
 112632/220893	20	Stoklasa.cz	
-112877/221187	55	Stoklasa.cz	
-112878/221187	35	Stoklasa.cz	
+112877/221187	50	Stoklasa.cz	
+112878/221187	25	Stoklasa.cz	
 112879/221187	10	Stoklasa.cz	
 112904/221228	55	Stoklasa.cz	
 112905/221228	35	Stoklasa.cz	
@@ -57937,13 +57945,13 @@ KNH465	40	Květa	30
 113438/224485	50	Stoklasa.cz	
 113438/224486	50	Stoklasa.cz	
 113438/224487	50	Stoklasa.cz	
-113438/255765	35	Stoklasa.cz	
-113439/221942	25	Stoklasa.cz	
-113439/221943	25	Stoklasa.cz	
+113438/255765	50	Stoklasa.cz	
+113439/221942	45	Stoklasa.cz	
+113439/221943	45	Stoklasa.cz	
 113439/224485	40	Stoklasa.cz	
-113439/224486	35	Stoklasa.cz	
+113439/224486	45	Stoklasa.cz	
 113439/224487	40	Stoklasa.cz	
-113439/255765	25	Stoklasa.cz	
+113439/255765	45	Stoklasa.cz	
 113434/221969	45	Stoklasa.cz	
 113434/221970	55	Stoklasa.cz	
 113434/224349	55	Stoklasa.cz	
@@ -58636,10 +58644,10 @@ KNH465	40	Květa	30
 127362/240434	15	Stoklasa.cz	
 127363/240434	10	Stoklasa.cz	
 127506/240434	45	Stoklasa.cz	
-127661/240894	45	Stoklasa.cz	
+127661/240894	55	Stoklasa.cz	
 127661/240895	40	Stoklasa.cz	
 127661/240896	45	Stoklasa.cz	
-127662/240894	15	Stoklasa.cz	
+127662/240894	35	Stoklasa.cz	
 127662/240895	10	Stoklasa.cz	
 127662/240896	15	Stoklasa.cz	
 127663/240894	5	Stoklasa.cz	
@@ -58931,11 +58939,11 @@ KNH465	40	Květa	30
 136709/287755	35	Stoklasa.cz	
 136710/251676	10	Stoklasa.cz	
 136710/287755	10	Stoklasa.cz	
-136849/251828	55	Stoklasa.cz	
-136849/294343	55	Stoklasa.cz	
+136849/251828	35	Stoklasa.cz	
+136849/294343	35	Stoklasa.cz	
 136850/251828	30	Stoklasa.cz	
-165766/251828	35	Stoklasa.cz	
-165766/294343	35	Stoklasa.cz	
+165766/251828	5	Stoklasa.cz	
+165766/294343	5	Stoklasa.cz	
 137127/252451	15	Stoklasa.cz	
 137127/252452	15	Stoklasa.cz	
 137128/252451	10	Stoklasa.cz	
@@ -63396,8 +63404,8 @@ S11-5102-800	50	Pawotex	40
 155951/286753	15	Stoklasa.cz	
 155951/286755	15	Stoklasa.cz	
 155951/286773	15	Stoklasa.cz	
-155948/279334	30	Stoklasa.cz	
-155948/279335	30	Stoklasa.cz	
+155948/279334	25	Stoklasa.cz	
+155948/279335	25	Stoklasa.cz	
 155949/279334	15	Stoklasa.cz	
 155949/279335	15	Stoklasa.cz	
 118258/279167	15	Stoklasa.cz	
@@ -64007,39 +64015,39 @@ AKN786221434160847	35		25
 141478/258003	40	Stoklasa.cz	
 141479/258003	15	Stoklasa.cz	
 147170/265951	50	Stoklasa.cz	
-147170/265952	50	Stoklasa.cz	
-147170/265953	50	Stoklasa.cz	
-147170/265954	50	Stoklasa.cz	
+147170/265952	45	Stoklasa.cz	
+147170/265953	45	Stoklasa.cz	
+147170/265954	45	Stoklasa.cz	
 147170/265955	35	Stoklasa.cz	
-147170/265956	50	Stoklasa.cz	
-147170/265957	50	Stoklasa.cz	
-147170/265958	50	Stoklasa.cz	
-147170/265959	50	Stoklasa.cz	
+147170/265956	45	Stoklasa.cz	
+147170/265957	45	Stoklasa.cz	
+147170/265958	45	Stoklasa.cz	
+147170/265959	45	Stoklasa.cz	
 147170/265960	55	Stoklasa.cz	
-147170/265961	50	Stoklasa.cz	
+147170/265961	45	Stoklasa.cz	
 147170/265962	50	Stoklasa.cz	
 147170/265963	50	Stoklasa.cz	
 147170/265964	50	Stoklasa.cz	
-147170/265965	50	Stoklasa.cz	
-147170/265966	50	Stoklasa.cz	
-147170/266049	50	Stoklasa.cz	
+147170/265965	45	Stoklasa.cz	
+147170/265966	45	Stoklasa.cz	
+147170/266049	45	Stoklasa.cz	
 147171/265951	25	Stoklasa.cz	
-147171/265952	25	Stoklasa.cz	
-147171/265953	25	Stoklasa.cz	
-147171/265954	25	Stoklasa.cz	
+147171/265952	15	Stoklasa.cz	
+147171/265953	15	Stoklasa.cz	
+147171/265954	15	Stoklasa.cz	
 147171/265955	10	Stoklasa.cz	
-147171/265956	25	Stoklasa.cz	
-147171/265957	25	Stoklasa.cz	
-147171/265958	25	Stoklasa.cz	
-147171/265959	25	Stoklasa.cz	
+147171/265956	15	Stoklasa.cz	
+147171/265957	15	Stoklasa.cz	
+147171/265958	15	Stoklasa.cz	
+147171/265959	15	Stoklasa.cz	
 147171/265960	35	Stoklasa.cz	
-147171/265961	25	Stoklasa.cz	
+147171/265961	15	Stoklasa.cz	
 147171/265962	35	Stoklasa.cz	
 147171/265963	25	Stoklasa.cz	
 147171/265964	25	Stoklasa.cz	
-147171/265965	25	Stoklasa.cz	
-147171/265966	25	Stoklasa.cz	
-147171/266049	25	Stoklasa.cz	
+147171/265965	15	Stoklasa.cz	
+147171/265966	15	Stoklasa.cz	
+147171/266049	15	Stoklasa.cz	
 147701/265951	10	Stoklasa.cz	
 147701/265952	10	Stoklasa.cz	
 147701/265953	10	Stoklasa.cz	
@@ -64861,7 +64869,7 @@ KNK0586	60		20
 156294/280006	40	Stoklasa.cz	35
 156294/280007	40	Stoklasa.cz	30
 156294/280008	40	Stoklasa.cz	30
-156294/280009	40	Stoklasa.cz	35
+156294/280009	40	Stoklasa.cz	30
 156295/280006	20	Stoklasa.cz	15
 156295/280007	20	Stoklasa.cz	10
 156295/280008	20	Stoklasa.cz	10
@@ -65770,7 +65778,7 @@ ZBYTEK019	-15	Signo	-35
 119312/278258	15	Stoklasa.cz	
 120124/229651	15	Stoklasa.cz	
 120125/229651	10	Stoklasa.cz	
-120393/229934	20	Stoklasa.cz	
+120393/229934	25	Stoklasa.cz	
 120394/229934	15	Stoklasa.cz	
 121082/230892	40	Stoklasa.cz	
 121082/231584	40	Stoklasa.cz	
@@ -65820,7 +65828,7 @@ ZBYTEK019	-15	Signo	-35
 138810/278973	15	Stoklasa.cz	
 138810/278974	15	Stoklasa.cz	
 138810/285998	15	Stoklasa.cz	
-138811/254129	35	Stoklasa.cz	0
+138811/254129	35	Stoklasa.cz	
 138812/254129	15	Stoklasa.cz	
 138813/254130	40	Stoklasa.cz	
 138814/254130	20	Stoklasa.cz	
@@ -66274,7 +66282,7 @@ ZBYTEK019	-15	Signo	-35
 110225/241445	35	Stoklasa.cz	
 110225/253561	35	Stoklasa.cz	
 110225/253563	40	Stoklasa.cz	
-110225/253564	40	Stoklasa.cz	
+110225/253564	30	Stoklasa.cz	
 110225/270148	35	Stoklasa.cz	
 110226/218319	10	Stoklasa.cz	
 110226/232370	10	Stoklasa.cz	
@@ -66464,7 +66472,7 @@ ZBYTEK019	-15	Signo	-35
 110796/289729	20	Stoklasa.cz	
 111246/219320	0	Stoklasa.cz	
 111246/234314	20	Stoklasa.cz	
-111246/263386	20	Stoklasa.cz	
+111246/263386	25	Stoklasa.cz	
 111247/219320	0	Stoklasa.cz	
 111247/234314	15	Stoklasa.cz	
 111247/263386	15	Stoklasa.cz	
@@ -66882,14 +66890,14 @@ ZBYTEK019	-15	Signo	-35
 142974/259949	10	Stoklasa.cz	
 142974/259950	10	Stoklasa.cz	
 142974/259951	10	Stoklasa.cz	
-143162/260164	-5	Stoklasa.cz	
+143162/260164	0	Stoklasa.cz	
 143162/260165	35	Stoklasa.cz	
 143162/260167	35	Stoklasa.cz	
 143162/260170	25	Stoklasa.cz	
 143162/260171	40	Stoklasa.cz	
 143162/267750	35	Stoklasa.cz	
 143162/275963	35	Stoklasa.cz	
-143162/275964	-5	Stoklasa.cz	
+143162/275964	0	Stoklasa.cz	
 143162/275974	35	Stoklasa.cz	
 143163/260164	-15	Stoklasa.cz	
 143163/260165	30	Stoklasa.cz	
@@ -66957,9 +66965,9 @@ ZBYTEK019	-15	Signo	-35
 150135/270554	15	Stoklasa.cz	
 150135/270555	15	Stoklasa.cz	
 150135/280252	25	Stoklasa.cz	
-150135/280253	25	Stoklasa.cz	
-150135/280254	25	Stoklasa.cz	
-150135/280255	25	Stoklasa.cz	
+150135/280253	30	Stoklasa.cz	
+150135/280254	30	Stoklasa.cz	
+150135/280255	30	Stoklasa.cz	
 150140/270563	20	Stoklasa.cz	
 150140/270564	30	Stoklasa.cz	
 150140/270565	40	Stoklasa.cz	
@@ -67006,9 +67014,9 @@ ZBYTEK019	-15	Signo	-35
 150272/270778	15	Stoklasa.cz	
 150273/270777	10	Stoklasa.cz	
 150273/270778	10	Stoklasa.cz	
-150318/270814	35	Stoklasa.cz	
+150318/270814	40	Stoklasa.cz	
 150318/270815	35	Stoklasa.cz	
-150319/270814	10	Stoklasa.cz	
+150319/270814	20	Stoklasa.cz	
 150319/270815	10	Stoklasa.cz	
 150342/270878	15	Stoklasa.cz	
 150342/270879	40	Stoklasa.cz	
@@ -67551,9 +67559,9 @@ ROSAPASTEL	35	Signo	15
 140817/254004	55	Stoklasa.cz	
 152015/273704	40	Stoklasa.cz	
 152015/275057	40	Stoklasa.cz	
-152016/273704	15	Stoklasa.cz	
-152016/275057	15	Stoklasa.cz	
-152020/273704	15	Stoklasa.cz	
+152016/273704	20	Stoklasa.cz	
+152016/275057	20	Stoklasa.cz	
+152020/273704	20	Stoklasa.cz	
 152020/275057	20	Stoklasa.cz	
 156200/279885	55	Stoklasa.cz	
 156200/285510	55	Stoklasa.cz	
@@ -69454,46 +69462,46 @@ PRE6490882	10	Cameleon
 157003/281242	20	Stoklasa.cz	
 157003/281243	20	Stoklasa.cz	
 157003/281244	20	Stoklasa.cz	
-157003/281245	25	Stoklasa.cz	
-157003/281246	25	Stoklasa.cz	
-157003/281247	25	Stoklasa.cz	
-157003/281248	25	Stoklasa.cz	
-157003/281249	25	Stoklasa.cz	
-157003/281250	25	Stoklasa.cz	
-157003/281251	25	Stoklasa.cz	
+157003/281245	40	Stoklasa.cz	
+157003/281246	40	Stoklasa.cz	
+157003/281247	40	Stoklasa.cz	
+157003/281248	40	Stoklasa.cz	
+157003/281249	40	Stoklasa.cz	
+157003/281250	40	Stoklasa.cz	
+157003/281251	40	Stoklasa.cz	
 157003/281252	20	Stoklasa.cz	
 157003/281253	20	Stoklasa.cz	
 157003/281254	20	Stoklasa.cz	
-157003/289291	25	Stoklasa.cz	
-157003/289301	25	Stoklasa.cz	
+157003/289291	40	Stoklasa.cz	
+157003/289301	40	Stoklasa.cz	
 157003/289939	40	Stoklasa.cz	
 157003/289940	25	Stoklasa.cz	
 157003/289941	40	Stoklasa.cz	
 157003/289942	40	Stoklasa.cz	
 157003/289943	40	Stoklasa.cz	
-157003/295645	25	Stoklasa.cz	
+157003/295645	40	Stoklasa.cz	
 157004/281241	20	Stoklasa.cz	
 157004/281242	20	Stoklasa.cz	
 157004/281243	20	Stoklasa.cz	
 157004/281244	20	Stoklasa.cz	
-157004/281245	15	Stoklasa.cz	
-157004/281246	15	Stoklasa.cz	
-157004/281247	15	Stoklasa.cz	
-157004/281248	15	Stoklasa.cz	
-157004/281249	15	Stoklasa.cz	
-157004/281250	15	Stoklasa.cz	
-157004/281251	15	Stoklasa.cz	
+157004/281245	20	Stoklasa.cz	
+157004/281246	20	Stoklasa.cz	
+157004/281247	20	Stoklasa.cz	
+157004/281248	20	Stoklasa.cz	
+157004/281249	20	Stoklasa.cz	
+157004/281250	20	Stoklasa.cz	
+157004/281251	20	Stoklasa.cz	
 157004/281252	20	Stoklasa.cz	
 157004/281253	20	Stoklasa.cz	
 157004/281254	20	Stoklasa.cz	
-157004/289291	15	Stoklasa.cz	
-157004/289301	15	Stoklasa.cz	
+157004/289291	20	Stoklasa.cz	
+157004/289301	20	Stoklasa.cz	
 157004/289939	20	Stoklasa.cz	
 157004/289940	20	Stoklasa.cz	
 157004/289941	20	Stoklasa.cz	
 157004/289942	20	Stoklasa.cz	
 157004/289943	20	Stoklasa.cz	
-157004/295645	15	Stoklasa.cz	
+157004/295645	20	Stoklasa.cz	
 157195/281493	40	Stoklasa.cz	
 157195/281507	40	Stoklasa.cz	
 157196/281493	20	Stoklasa.cz	
@@ -70272,10 +70280,10 @@ AB9723	45	Abtex	35
 157466/281990	20	Stoklasa.cz	
 157466/281991	20	Stoklasa.cz	
 157466/281992	20	Stoklasa.cz	
-157551/282056	30	Stoklasa.cz	
+157551/282056	35	Stoklasa.cz	
 157552/282056	10	Stoklasa.cz	
-157553/282057	30	Stoklasa.cz	
-157553/282140	30	Stoklasa.cz	
+157553/282057	35	Stoklasa.cz	
+157553/282140	35	Stoklasa.cz	
 157554/282057	10	Stoklasa.cz	
 157554/282140	10	Stoklasa.cz	
 153256/275662	40	Stoklasa.cz	
@@ -70700,10 +70708,10 @@ AB9723	45	Abtex	35
 157871/282421	30	Stoklasa.cz	
 157872/282420	15	Stoklasa.cz	
 157872/282421	15	Stoklasa.cz	
-157866/282486	40	Stoklasa.cz	
-157866/282487	40	Stoklasa.cz	
-157867/282486	20	Stoklasa.cz	
-157867/282487	20	Stoklasa.cz	
+157866/282486	20	Stoklasa.cz	
+157866/282487	20	Stoklasa.cz	
+157867/282486	15	Stoklasa.cz	
+157867/282487	15	Stoklasa.cz	
 157864/282444	40	Stoklasa.cz	
 157864/282445	40	Stoklasa.cz	
 157864/282446	40	Stoklasa.cz	
@@ -72176,7 +72184,7 @@ PUER	20
 96425/45620	30	Stoklasa.cz	
 96429/191782	25	Stoklasa.cz	
 96429/45620	25	Stoklasa.cz	
-157125/281378	25	Stoklasa.cz	
+157125/281378	15	Stoklasa.cz	
 157126/281378	10	Stoklasa.cz	
 157146/281399	40	Stoklasa.cz	
 157146/281400	40	Stoklasa.cz	
@@ -72632,14 +72640,14 @@ KONSOFA	15	kameleon-pro	5
 109929/109746	10	Stoklasa.cz	
 109929/109747	10	Stoklasa.cz	
 109929/238988	10	Stoklasa.cz	
-17967/109743	35	Stoklasa.cz	
-17967/109744	35	Stoklasa.cz	
-17967/109746	35	Stoklasa.cz	
-17967/109747	35	Stoklasa.cz	
+17967/109743	15	Stoklasa.cz	
+17967/109744	15	Stoklasa.cz	
+17967/109746	15	Stoklasa.cz	
+17967/109747	15	Stoklasa.cz	
 17967/238988	35	Stoklasa.cz	
-44205/109743	55	Stoklasa.cz	
+44205/109743	45	Stoklasa.cz	
 44205/109744	55	Stoklasa.cz	
-44205/109746	55	Stoklasa.cz	
+44205/109746	45	Stoklasa.cz	
 44205/109747	55	Stoklasa.cz	
 44205/238988	55	Stoklasa.cz	
 96835/109743	10	Stoklasa.cz	
@@ -73080,7 +73088,7 @@ KONSOFA	15	kameleon-pro	5
 94353/127593	55	Stoklasa.cz	
 94353/177142	55	Stoklasa.cz	
 94353/231030	55	Stoklasa.cz	
-120521/129037	25	Stoklasa.cz	
+120521/129037	40	Stoklasa.cz	
 120521/129067	40	Stoklasa.cz	
 120521/129068	40	Stoklasa.cz	
 120521/129069	50	Stoklasa.cz	
@@ -78097,6 +78105,18 @@ KONSOFA	15	kameleon-pro	5
 141607/286618	30	Stoklasa.cz	
 141607/286619	30	Stoklasa.cz	
 141607/286620	30	Stoklasa.cz	
+141607/296878	30	Stoklasa.cz	
+141607/296879	30	Stoklasa.cz	
+141607/296880	30	Stoklasa.cz	
+141607/296881	30	Stoklasa.cz	
+141607/296882	30	Stoklasa.cz	
+141607/296883	30	Stoklasa.cz	
+141607/296884	30	Stoklasa.cz	
+141607/296885	30	Stoklasa.cz	
+141607/296886	30	Stoklasa.cz	
+141607/296887	30	Stoklasa.cz	
+141607/296888	30	Stoklasa.cz	
+141607/296889	30	Stoklasa.cz	
 142039/258128	15	Stoklasa.cz	
 142039/258129	15	Stoklasa.cz	
 142039/258130	15	Stoklasa.cz	
@@ -78111,6 +78131,18 @@ KONSOFA	15	kameleon-pro	5
 142039/286618	15	Stoklasa.cz	
 142039/286619	15	Stoklasa.cz	
 142039/286620	15	Stoklasa.cz	
+142039/296878	15	Stoklasa.cz	
+142039/296879	15	Stoklasa.cz	
+142039/296880	15	Stoklasa.cz	
+142039/296881	15	Stoklasa.cz	
+142039/296882	15	Stoklasa.cz	
+142039/296883	15	Stoklasa.cz	
+142039/296884	15	Stoklasa.cz	
+142039/296885	15	Stoklasa.cz	
+142039/296886	15	Stoklasa.cz	
+142039/296887	15	Stoklasa.cz	
+142039/296888	15	Stoklasa.cz	
+142039/296889	15	Stoklasa.cz	
 141613/258175	25	Stoklasa.cz	
 141613/258177	15	Stoklasa.cz	
 141613/258178	25	Stoklasa.cz	
@@ -78244,18 +78276,18 @@ KONSOFA	15	kameleon-pro	5
 141971/270362	10	Stoklasa.cz	
 142058/258782	30	Stoklasa.cz	
 142059/258782	15	Stoklasa.cz	
-142345/259110	55	Stoklasa.cz	
-142345/259111	55	Stoklasa.cz	
-142345/259112	55	Stoklasa.cz	
+142345/259110	30	Stoklasa.cz	
+142345/259111	30	Stoklasa.cz	
+142345/259112	30	Stoklasa.cz	
 142345/259113	55	Stoklasa.cz	
 142345/259114	55	Stoklasa.cz	
-142345/259115	55	Stoklasa.cz	
-142346/259110	35	Stoklasa.cz	
-142346/259111	35	Stoklasa.cz	
-142346/259112	35	Stoklasa.cz	
+142345/259115	30	Stoklasa.cz	
+142346/259110	15	Stoklasa.cz	
+142346/259111	15	Stoklasa.cz	
+142346/259112	15	Stoklasa.cz	
 142346/259113	35	Stoklasa.cz	
 142346/259114	35	Stoklasa.cz	
-142346/259115	35	Stoklasa.cz	
+142346/259115	15	Stoklasa.cz	
 142343/259310	15	Stoklasa.cz	
 142343/259311	55	Stoklasa.cz	
 142343/259312	15	Stoklasa.cz	
@@ -82729,7 +82761,7 @@ KONSOFA	15	kameleon-pro	5
 77008/186530	35	Stoklasa.cz	
 105545/186978	5	Stoklasa.cz	
 114312/186978	55	Stoklasa.cz	
-77120/186978	25	Stoklasa.cz	
+77120/186978	15	Stoklasa.cz	
 106783/188401	20	Stoklasa.cz	
 108986/188401	20	Stoklasa.cz	
 77538/188401	40	Stoklasa.cz	
@@ -84450,7 +84482,7 @@ KONSOFA	15	kameleon-pro	5
 136652/251678	35	Stoklasa.cz	
 136653/251677	10	Stoklasa.cz	
 136653/251678	10	Stoklasa.cz	
-136660/251644	60	Stoklasa.cz	
+136660/251644	55	Stoklasa.cz	
 136661/251644	35	Stoklasa.cz	
 136662/251644	10	Stoklasa.cz	
 136851/251788	45	Stoklasa.cz	
@@ -86186,14 +86218,14 @@ KONSOFA	15	kameleon-pro	5
 153291/280781	20	Stoklasa.cz	
 153291/281345	20	Stoklasa.cz	
 153291/281346	20	Stoklasa.cz	
-153288/275626	40	Stoklasa.cz	
-153288/275627	40	Stoklasa.cz	
-153288/275628	40	Stoklasa.cz	
-153288/275629	40	Stoklasa.cz	
-153289/275626	20	Stoklasa.cz	
-153289/275627	20	Stoklasa.cz	
-153289/275628	20	Stoklasa.cz	
-153289/275629	20	Stoklasa.cz	
+153288/275626	20	Stoklasa.cz	
+153288/275627	20	Stoklasa.cz	
+153288/275628	20	Stoklasa.cz	
+153288/275629	20	Stoklasa.cz	
+153289/275626	10	Stoklasa.cz	
+153289/275627	10	Stoklasa.cz	
+153289/275628	10	Stoklasa.cz	
+153289/275629	10	Stoklasa.cz	
 153304/275573	40	Stoklasa.cz	
 153304/275574	40	Stoklasa.cz	
 153305/275573	20	Stoklasa.cz	
@@ -87839,7 +87871,7 @@ KONSOFA	15	kameleon-pro	5
 142656/259521	15	Stoklasa.cz	
 142656/259522	15	Stoklasa.cz	
 142656/259523	15	Stoklasa.cz	
-142656/259524	15	Stoklasa.cz	
+142656/259524	10	Stoklasa.cz	
 142656/259526	15	Stoklasa.cz	
 142656/259527	15	Stoklasa.cz	
 142657/259518	10	Stoklasa.cz	
@@ -92498,9 +92530,9 @@ PREW87P77	30	Wouters	40
 158089/282788	10	Stoklasa.cz	
 158089/282789	10	Stoklasa.cz	
 158089/282790	10	Stoklasa.cz	
-157701/282764	20	Stoklasa.cz	
-157701/282765	20	Stoklasa.cz	
-157701/282766	20	Stoklasa.cz	
+157701/282764	25	Stoklasa.cz	
+157701/282765	25	Stoklasa.cz	
+157701/282766	25	Stoklasa.cz	
 158966/282764	10	Stoklasa.cz	
 158966/282765	10	Stoklasa.cz	
 158966/282766	10	Stoklasa.cz	
@@ -94327,7 +94359,7 @@ AB2J01	-5	ABJ Trade	35
 158734/283949	15	Stoklasa.cz	
 158734/283950	15	Stoklasa.cz	
 158734/283951	15	Stoklasa.cz	
-159063/284572	15	Stoklasa.cz	
+159063/284572	25	Stoklasa.cz	
 159063/284573	25	Stoklasa.cz	
 159064/284572	15	Stoklasa.cz	
 159064/284573	15	Stoklasa.cz	
@@ -94974,12 +95006,12 @@ W703	55	Wouters	15
 153884/276351	10	Stoklasa.cz	
 153884/276352	10	Stoklasa.cz	
 153884/276353	10	Stoklasa.cz	
-158183/282924	55	Stoklasa.cz	
+158183/282924	45	Stoklasa.cz	
 158183/282925	55	Stoklasa.cz	
-158183/282926	55	Stoklasa.cz	
-158184/282924	35	Stoklasa.cz	
+158183/282926	45	Stoklasa.cz	
+158184/282924	15	Stoklasa.cz	
 158184/282925	35	Stoklasa.cz	
-158184/282926	35	Stoklasa.cz	
+158184/282926	15	Stoklasa.cz	
 158185/282924	10	Stoklasa.cz	
 158185/282925	10	Stoklasa.cz	
 158185/282926	10	Stoklasa.cz	
@@ -144397,8 +144429,12 @@ V24P001	55	Cameleon	30
 164758/293320	10	Stoklasa.cz	
 164749/293407	40	Stoklasa.cz	
 164749/293408	40	Stoklasa.cz	
+164749/297127	40	Stoklasa.cz	
+164749/297128	40	Stoklasa.cz	
 164750/293407	20	Stoklasa.cz	
 164750/293408	20	Stoklasa.cz	
+164750/297127	20	Stoklasa.cz	
+164750/297128	20	Stoklasa.cz	
 164923/293538	25	Stoklasa.cz	
 164924/293538	15	Stoklasa.cz	
 165606/294250	40	Stoklasa.cz	
@@ -147886,6 +147922,7 @@ RS0202190	35	Quality Textiles	30
 167210/296096	15	Stoklasa.cz	
 167261/296180	25	Stoklasa.cz	
 167261/296181	25	Stoklasa.cz	
+167262/296181	15	Stoklasa.cz	
 167263/296182	25	Stoklasa.cz	
 167263/296183	25	Stoklasa.cz	
 167263/296184	25	Stoklasa.cz	
@@ -148671,14 +148708,18 @@ KNH202658	20	Nooteboom	15
 167390/296460	25	Stoklasa.cz	
 167390/296461	25	Stoklasa.cz	
 167390/296462	25	Stoklasa.cz	
+167390/297129	25	Stoklasa.cz	
 167391/296452	15	Stoklasa.cz	
 167391/296453	15	Stoklasa.cz	
+167391/296454	15	Stoklasa.cz	
 167391/296455	15	Stoklasa.cz	
 167391/296456	15	Stoklasa.cz	
 167391/296458	15	Stoklasa.cz	
 167391/296459	15	Stoklasa.cz	
+167391/296460	15	Stoklasa.cz	
 167391/296461	15	Stoklasa.cz	
 167391/296462	15	Stoklasa.cz	
+167391/297129	15	Stoklasa.cz	
 167379/296302	25	Stoklasa.cz	
 167379/296303	25	Stoklasa.cz	
 167379/296304	25	Stoklasa.cz	
@@ -148734,6 +148775,7 @@ KNH202658	20	Nooteboom	15
 167443/296687	25	Stoklasa.cz	
 167443/296688	25	Stoklasa.cz	
 167443/296724	25	Stoklasa.cz	
+167443/297114	25	Stoklasa.cz	
 167443/297115	25	Stoklasa.cz	
 167444/296680	15	Stoklasa.cz	
 167444/296682	15	Stoklasa.cz	
@@ -148742,6 +148784,7 @@ KNH202658	20	Nooteboom	15
 167444/296685	15	Stoklasa.cz	
 167444/296688	15	Stoklasa.cz	
 167444/296724	15	Stoklasa.cz	
+167444/297114	15	Stoklasa.cz	
 166566/295237	25	Stoklasa.cz	
 166567/295237	15	Stoklasa.cz	
 167155/296015	25	Stoklasa.cz	
@@ -149507,19 +149550,91 @@ DOP018	75	Mutsaers
 167513/296971	15	Stoklasa.cz	
 167513/296972	15	Stoklasa.cz	
 167513/296974	15	Stoklasa.cz	
-165933/294479	60	Stoklasa.cz	
+165933/294479	55	Stoklasa.cz	
 165934/294479	35	Stoklasa.cz	
 165935/294479	5	Stoklasa.cz	
-165929/294478	60	Stoklasa.cz	
+165929/294478	55	Stoklasa.cz	
 165930/294478	35	Stoklasa.cz	
 165931/294478	5	Stoklasa.cz	
-165971/294490	60	Stoklasa.cz	
+165971/294490	55	Stoklasa.cz	
 165972/294490	35	Stoklasa.cz	
 165973/294490	5	Stoklasa.cz	
-166329/294491	60	Stoklasa.cz	
+166329/294491	55	Stoklasa.cz	
 166330/294491	35	Stoklasa.cz	
 166331/294491	10	Stoklasa.cz	
-165964/294488	60	Stoklasa.cz	
+165964/294488	55	Stoklasa.cz	
 165965/294488	35	Stoklasa.cz	
-165967/294489	60	Stoklasa.cz	
+165967/294489	55	Stoklasa.cz	
 165968/294489	35	Stoklasa.cz	
+166402/295077	60	Stoklasa.cz	
+166410/295077	35	Stoklasa.cz	
+166411/295077	10	Stoklasa.cz	
+166184/295358	30	Stoklasa.cz	
+166184/295359	30	Stoklasa.cz	
+166184/295360	30	Stoklasa.cz	
+166184/295361	30	Stoklasa.cz	
+166184/295362	30	Stoklasa.cz	
+166184/295363	30	Stoklasa.cz	
+166185/295358	15	Stoklasa.cz	
+166185/295359	15	Stoklasa.cz	
+166185/295360	15	Stoklasa.cz	
+166185/295361	15	Stoklasa.cz	
+166185/295362	15	Stoklasa.cz	
+166185/295363	15	Stoklasa.cz	
+166976/295721	40	Stoklasa.cz	
+166976/295722	40	Stoklasa.cz	
+166976/295723	40	Stoklasa.cz	
+166977/295721	20	Stoklasa.cz	
+166977/295722	20	Stoklasa.cz	
+166977/295723	20	Stoklasa.cz	
+167016/295761	40	Stoklasa.cz	
+167017/295761	20	Stoklasa.cz	
+167019/295762	40	Stoklasa.cz	
+167020/295762	20	Stoklasa.cz	
+167022/295763	40	Stoklasa.cz	
+167023/295763	20	Stoklasa.cz	
+167025/295764	40	Stoklasa.cz	
+167026/295764	20	Stoklasa.cz	
+167028/295765	40	Stoklasa.cz	
+167028/295766	40	Stoklasa.cz	
+167028/295767	40	Stoklasa.cz	
+167028/295768	40	Stoklasa.cz	
+167029/295765	20	Stoklasa.cz	
+167029/295766	20	Stoklasa.cz	
+167029/295767	20	Stoklasa.cz	
+167029/295768	20	Stoklasa.cz	
+167083/295862	40	Stoklasa.cz	
+167083/295863	40	Stoklasa.cz	
+167083/295864	40	Stoklasa.cz	
+167083/295865	40	Stoklasa.cz	
+167083/295866	40	Stoklasa.cz	
+167083/295867	40	Stoklasa.cz	
+167084/295862	20	Stoklasa.cz	
+167084/295863	20	Stoklasa.cz	
+167084/295864	20	Stoklasa.cz	
+167084/295865	20	Stoklasa.cz	
+167084/295866	20	Stoklasa.cz	
+167084/295867	20	Stoklasa.cz	
+167104/295895	40	Stoklasa.cz	
+167104/295896	40	Stoklasa.cz	
+167104/295897	40	Stoklasa.cz	
+167104/295898	40	Stoklasa.cz	
+167104/295899	40	Stoklasa.cz	
+167105/295895	20	Stoklasa.cz	
+167105/295896	20	Stoklasa.cz	
+167105/295897	20	Stoklasa.cz	
+167105/295898	20	Stoklasa.cz	
+167105/295899	20	Stoklasa.cz	
+167087/295875	40	Stoklasa.cz	
+167087/295876	40	Stoklasa.cz	
+167087/295877	40	Stoklasa.cz	
+167087/295878	40	Stoklasa.cz	
+167087/295879	40	Stoklasa.cz	
+167087/295880	40	Stoklasa.cz	
+167088/295875	20	Stoklasa.cz	
+167088/295876	20	Stoklasa.cz	
+167088/295877	20	Stoklasa.cz	
+167088/295878	20	Stoklasa.cz	
+167088/295879	20	Stoklasa.cz	
+167088/295880	20	Stoklasa.cz	
+DOP019	30	Quality Textiles	
