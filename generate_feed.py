@@ -54,11 +54,28 @@ def format_margin(rounded: float) -> str:
     return str(int(rounded)) if rounded == int(rounded) else str(rounded)
 
 
+def describe(raw: str) -> str:
+    """Popis souboru pro chybovou hlášku. Bez obsahu, logy jsou veřejné."""
+    start = raw.lstrip()[:200].lower()
+    if "<html" in start or "<!doctype" in start:
+        return "webová stránka (HTML), ne export"
+    if start.startswith("<"):
+        return "XML, potřebujeme CSV"
+    if start.startswith("pk"):
+        return "XLSX, potřebujeme CSV"
+    header = raw.split("\n", 1)[0]
+    counts = ", ".join(f"{name} {header.count(ch)}x" for name, ch in (("středník", ";"), ("čárka", ","), ("tabulátor", "\t")))
+    return f"text, {raw.count(chr(10))} řádků, v hlavičce {counts}"
+
+
 def process(raw_csv: str) -> tuple[list[dict], list[str]]:
     reader = csv.DictReader(io.StringIO(raw_csv), delimiter=";")
     missing = [c for c in REQUIRED_COLUMNS if c not in (reader.fieldnames or [])]
     if missing:
-        raise SystemExit(f"V exportu chybí sloupce: {', '.join(missing)}. Zkontroluj šablonu v Shoptetu.")
+        raise SystemExit(
+            f"V exportu chybí sloupce: {', '.join(missing)}. Zkontroluj šablonu v Shoptetu. "
+            f"Stažený soubor: {describe(raw_csv)}"
+        )
     rows = []
     skipped = []
 
