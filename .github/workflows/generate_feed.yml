@@ -24,6 +24,8 @@ jobs:
 
       - name: Generate feed
         run: python generate_feed.py
+        env:
+          MAMTEX_MERCHANT_FEED_URL: ${{ secrets.MAMTEX_MERCHANT_FEED_URL }}
 
       - name: Commit and push if changed
         run: |

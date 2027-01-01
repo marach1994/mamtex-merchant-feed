@@ -6,11 +6,9 @@ import os
 import time
 import requests
 
-FEED_URL = (
-    "https://www.mamtex.cz/export/products.csv"
-    "?patternId=290&partnerId=8"
-    "&hash=6ab834315cf9d11e825e5f753589c85b9b9598a212eb72db02650da05496df43"
-)
+# Celá URL exportu (vč. hashe) je v GitHub Secret MAMTEX_MERCHANT_FEED_URL – nikdy ji
+# necommitovat ani nevypisovat do logu, repo i jeho logy jsou veřejné.
+FEED_URL = os.environ.get("MAMTEX_MERCHANT_FEED_URL", "").strip()
 OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "docs", "feed.tsv")
 MAX_RETRIES = 3
 RETRY_DELAY = 5
@@ -26,7 +24,9 @@ def fetch_csv(url: str) -> str:
             resp.raise_for_status()
             return resp.content.decode("windows-1250")
         except requests.RequestException as exc:
-            log.warning("Attempt %d/%d failed: %s", attempt, MAX_RETRIES, exc)
+            # text výjimky obsahuje celou URL včetně hashe, proto jen typ a stavový kód
+            status = exc.response.status_code if exc.response is not None else "-"
+            log.warning("Attempt %d/%d failed: %s (HTTP %s)", attempt, MAX_RETRIES, type(exc).__name__, status)
             if attempt < MAX_RETRIES:
                 time.sleep(RETRY_DELAY)
     raise RuntimeError(f"Failed to fetch feed after {MAX_RETRIES} attempts")
@@ -112,7 +112,9 @@ def write_tsv(rows: list[dict], path: str) -> None:
 
 
 def main() -> None:
-    log.info("Fetching feed from %s", FEED_URL)
+    if not FEED_URL:
+        raise SystemExit("Chybí proměnná prostředí MAMTEX_MERCHANT_FEED_URL")
+    log.info("Fetching feed")
     raw = fetch_csv(FEED_URL)
 
     rows, skipped = process(raw)
