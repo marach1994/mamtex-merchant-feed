@@ -12,7 +12,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
 
-    steps:
+    steps: &kroky
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
@@ -36,3 +36,17 @@ jobs:
             git commit -m "chore: update feed $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # Blokované adresy nejsou v přístupovém logu Shoptetu, pro podporu je potřeba znát odsud.
+      - name: Adresa stroje (pro dohledání 403 ze Shoptetu)
+        if: failure()
+        run: curl -s --max-time 10 https://api.ipify.org || true
+
+  # Druhý pokus na novém stroji (jiná IP adresa), jen když první job selže.
+  # Shoptet část adres GitHubu odmítá chybou 403, opakování na stejném stroji nepomáhá.
+  # Kroky jsou tytéž (YAML alias na &kroky).
+  opakovani:
+    needs: generate
+    if: failure()
+    runs-on: ubuntu-latest
+    steps: *kroky
