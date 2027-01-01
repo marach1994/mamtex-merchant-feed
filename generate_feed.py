@@ -10,6 +10,7 @@ import requests
 # necommitovat ani nevypisovat do logu, repo i jeho logy jsou veřejné.
 FEED_URL = os.environ.get("MAMTEX_MERCHANT_FEED_URL", "").strip()
 OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "docs", "feed.tsv")
+REQUIRED_COLUMNS = ("code", "price", "purchasePrice", "supplier", "actionPrice")
 MAX_RETRIES = 3
 RETRY_DELAY = 5
 
@@ -17,12 +18,20 @@ logging.basicConfig(level=logging.INFO, format="%(message)s")
 log = logging.getLogger(__name__)
 
 
+def decode_csv(data: bytes) -> str:
+    """Kódování se volí v šabloně exportu: UTF-8, jinak Windows-1250."""
+    try:
+        return data.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return data.decode("windows-1250")
+
+
 def fetch_csv(url: str) -> str:
     for attempt in range(1, MAX_RETRIES + 1):
         try:
             resp = requests.get(url, timeout=(15, 180))
             resp.raise_for_status()
-            return resp.content.decode("windows-1250")
+            return decode_csv(resp.content)
         except requests.RequestException as exc:
             # text výjimky obsahuje celou URL včetně hashe, proto jen typ a stavový kód
             status = exc.response.status_code if exc.response is not None else "-"
@@ -47,6 +56,9 @@ def format_margin(rounded: float) -> str:
 
 def process(raw_csv: str) -> tuple[list[dict], list[str]]:
     reader = csv.DictReader(io.StringIO(raw_csv), delimiter=";")
+    missing = [c for c in REQUIRED_COLUMNS if c not in (reader.fieldnames or [])]
+    if missing:
+        raise SystemExit(f"V exportu chybí sloupce: {', '.join(missing)}. Zkontroluj šablonu v Shoptetu.")
     rows = []
     skipped = []
 
