@@ -3,6 +3,7 @@ import io
 import logging
 import math
 import os
+import re
 import time
 import requests
 
@@ -143,7 +144,8 @@ def write_tsv(rows: list[dict], path: str) -> None:
 def main() -> None:
     if not FEED_URL:
         raise SystemExit("Chybí proměnná prostředí MAMTEX_MERCHANT_FEED_URL")
-    log.info("Fetching feed")
+    template = re.search(r"[?&]patternId=(-?\d+)", FEED_URL)
+    log.info("Fetching feed, šablona exportu %s", template.group(1) if template else "?")
     raw = fetch_csv(FEED_URL)
 
     rows, skipped = process(raw)
